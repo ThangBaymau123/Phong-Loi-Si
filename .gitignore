@@ -1,0 +1,47 @@
+# Gradle and Minecraft local data
+.gradle/
+build/
+out/
+run/
+run-smoke/
+logs/
+crash-reports/
+saves/
+*.log
+*.hprof
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local exports and private inputs
+/release*/
+/backup*/
+/dist/
+/GitHub/
+*.zip
+*.bundle
+*.mp4
+*.mov
+*.wav
+*.glb
+!art/meshy-10890f75.glb
+/art/*.png
+.env
+.env.*
+*.pem
+*.key
+*.jks
+*.p12
+
+# IDE and tool caches
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+.DS_Store
+Thumbs.db
+node_modules/
+__pycache__/
+.venv/
+*.pyc

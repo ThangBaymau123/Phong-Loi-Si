@@ -1,0 +1,65 @@
+﻿PHONG LÔI SÍ   |   Minecraft Java 1.21.1 • Fabric   |   v1.4.0
+
+NÂNG CẤP TỪ 1.3.0
+Thoát game, thay tệp phong-loi-si-1.3.0+mc1.21.1.jar bằng bản 1.4.0. Giữ nguyên Fabric API.
+Vật phẩm có sẵn giữ nguyên mã. Không cần tạo thế giới mới.
+
+CÀI ĐẶT
+1. Chọn hồ sơ Minecraft Java 1.21.1 với Fabric Loader từ 0.16.14, chạy bằng Java 21.
+   Nếu chưa có Fabric, tải trình cài tại https://fabricmc.net/use/installer/
+2. Mở thư mục game của hồ sơ đó. Trên Windows, đường dẫn mặc định là %APPDATA%\.minecraft
+3. Giải nén gói này. Chép các tệp .jar trong thư mục mods vào thư mục mods của hồ sơ.
+   Nếu đã cài Fabric API tương thích 1.21.1, chỉ chép phong-loi-si-1.4.0+mc1.21.1.jar.
+   Tránh để hai bản của cùng một mod. Nếu chơi trên máy chủ Fabric, cài ở cả hai phía.
+   Khi chơi nhiều người, cả máy chủ và máy khách cần dùng cùng bản Phong Lôi Sí 1.4.0.
+4. Vào game và chọn tiếng Việt nếu muốn thấy tên kỹ năng bằng tiếng Việt.
+
+LẤY CÁNH
+Tìm Phong Lôi Sí trong nhóm Công cụ ở chế độ Sáng tạo, hoặc dùng lệnh khi có quyền
+/give @s phongloisi:phong_loi_si
+
+Trong Sinh tồn, đặt nguyên liệu trên bàn chế tạo theo sơ đồ dưới đây.
+   Lông chim       | Màng da Phantom | Lông chim
+   Trái tim biển   | Cánh cứng Elytra| Trái tim biển
+   Mảnh thạch anh tím | Cột thu lôi  | Mảnh thạch anh tím
+
+ĐIỀU KHIỂN
+Nhấn F5 để xem cánh ở góc nhìn thứ ba.
+H     Gọi cánh từ túi đồ hoặc thanh nhanh. Nhấn lại để thu cánh.
+      Khi đang mặc giáp ngực, H đổi giáp với cánh. Thu cánh trong cùng phiên sẽ
+      mặc lại giáp nếu mod tìm thấy nó trong túi. Nếu túi đầy và không có giáp
+      để đổi lại, cánh vẫn được giữ trên lưng. Chờ khoảng 0,65 giây giữa hai lần.
+      Khi đang bay, thu cánh sẽ ngắt bay, dừng đà tiến và rơi ngay cả trong Sáng tạo.
+      Trong Sinh tồn, bạn có thể chịu sát thương khi rơi. Hãy đáp trước khi thu.
+G     Phi hành. Trên đất, nhân vật nhún lấy đà khoảng 0,25 giây rồi quạt cánh bay lên.
+      Nhấn G lần nữa để tắt bay. Để đáp có kiểm soát, giữ C đến khi chân chạm đất.
+      Cánh sẽ xòe hãm, nhân vật đưa chân ra và chùng người khi đáp.
+      Thử F5 khi không mặc quần giáp và giày để thấy rõ khớp gối.
+      Khi có giáp chân hoặc giày, nhân vật dùng tư thế bước so le để tránh lệch giáp.
+W     Chúi người về trước, tăng tốc theo hướng nhìn. Giữ Ctrl để bay nhanh.
+      Hướng xuống để lấy đà, ngẩng lên để leo cao. Rẽ bằng chuột hoặc A/D.
+      Khi thả W, cánh lướt thêm rồi tự dựng người về tư thế lơ lửng.
+S     Hãm nhanh. Khi giữ cả W và S, phanh được ưu tiên.
+      Space nâng người lên, C hạ xuống. Nhân vật có thể đáp khi chạm đất.
+      Cơ chế va chạm vẫn theo kích thước nhân vật đứng. Hãy chừa khoảng trống khi bay.
+Shift Giữ khi đang bay để tăng tốc theo hướng nhìn. Có thể dùng ngay khi lơ lửng.
+      Khi tăng tốc có tiếng sấm, vòng xung điện và vệt sét ở hai đầu cánh.
+      Dùng phím cúi người của Minecraft nếu bạn đã đổi Shift. S để phanh, C để hạ thấp.
+V     Phong Độn. Lướt theo hướng nhìn và tự bật bay. Hồi trong 1,6 giây.
+R     Lôi Độn. Dịch chuyển theo hướng nhìn tối đa 24 khối và tự bật bay.
+      Có 3 lượt, mỗi lượt hồi sau 3 giây. Có thể nối đòn cách nhau 0,3 giây.
+      Ngắm ngang hoặc chếch lên khi đứng trên đất. Cánh dừng trước vật cản và chất lỏng.
+      Cả nơi đi và nơi đến đều mở vết nứt dưới chân trong khoảng 1,7 giây.
+      Các mảnh vỡ lơ lửng giữa không trung. Hiệu ứng này không phá khối.
+      Ba vạch màu vàng ở góc dưới bên phải thể hiện số lượt còn lại.
+
+Có thể đổi phím trong Tùy chọn → Điều khiển → Phím → Phong Lôi Sí.
+Bật tùy chọn ẩn ánh chớp trong phần Trợ năng để ẩn các tia sét tùy biến.
+Cánh không kích hoạt kỹ năng khi đang ngồi trên phương tiện, ngủ, ở trong nước hay dung nham.
+Hãy hạ xuống gần đất trước khi tắt bay hoặc tháo cánh để tránh sát thương khi rơi.
+Gói này không chứa nhân vật hoặc trang phục. Cánh hiện trên skin Minecraft của bạn.
+
+Âm thanh của bản 1.4 được cắt và phối từ bản ghi phim người dùng cung cấp.
+Điều chỉnh âm lượng ở mục Người chơi. Một số mẫu có thể còn tiếng nền.
+
+Gói kèm Fabric API 0.116.19+1.21.1, giấy phép Apache 2.0 nằm trong tệp JAR của Fabric API.

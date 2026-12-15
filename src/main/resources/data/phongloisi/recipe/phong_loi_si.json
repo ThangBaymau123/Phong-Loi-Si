@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["FPF", "HEH", "ACA"],
+  "key": {
+    "F": {"item":"minecraft:feather"},
+    "P": {"item":"minecraft:phantom_membrane"},
+    "H": {"item":"minecraft:heart_of_the_sea"},
+    "E": {"item":"minecraft:elytra"},
+    "A": {"item":"minecraft:amethyst_shard"},
+    "C": {"item":"minecraft:lightning_rod"}
+  },
+  "result": {"id":"phongloisi:phong_loi_si","count":1}
+}

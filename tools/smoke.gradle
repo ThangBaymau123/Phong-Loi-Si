@@ -1,0 +1,18 @@
+// Only the local runClient test includes this entrypoint. Keep the release build separate.
+sourceSets.main.java.srcDir 'tools/smoke'
+processResources {
+    doLast {
+        def manifest = new File(destinationDir, "fabric.mod.json")
+        def data = new groovy.json.JsonSlurper().parse(manifest)
+        data.entrypoints.client.add("vn.raeke.pls.Smoke")
+        manifest.text = groovy.json.JsonOutput.toJson(data)
+        def config = new File(destinationDir, "phongloisi.client.mixins.json")
+        def mixins = new groovy.json.JsonSlurper().parse(config)
+        mixins.client.add("OrbitMixin")
+        config.text = groovy.json.JsonOutput.toJson(mixins)
+    }
+}
+loom.runs.client {
+    runDir 'run-smoke'
+    programArgs '--width', '1366', '--height', '768'
+}

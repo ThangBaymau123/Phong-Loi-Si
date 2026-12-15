@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "vn.raeke.pls.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["FlightMovementMixin", "FlightRendererMixin", "FlightModelMixin"],
+  "injectors": {"defaultRequire": 1}
+}

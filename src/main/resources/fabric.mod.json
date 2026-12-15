@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1, "id": "phongloisi", "version": "${version}",
+  "name": "Phong Lôi Sí", "description": "Wind and Thunder Wings • Phi hành, Phong Độn và Lôi Độn",
+  "environment": "*",
+  "mixins": [{"config":"phongloisi.client.mixins.json","environment":"client"}],
+  "entrypoints": {
+    "main": ["vn.raeke.pls.PhongLoiSi"],
+    "client": ["vn.raeke.pls.WingClient"]
+  },
+  "icon": "assets/phongloisi/icon.png",
+  "depends": {"fabricloader": ">=0.16.14","minecraft":"1.21.1","java":">=21","fabric-api":"*"}
+}

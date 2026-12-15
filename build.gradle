@@ -1,0 +1,51 @@
+plugins {
+    id 'fabric-loom' version '1.10.5'
+}
+group = 'vn.raeke'
+version = '1.4.0+mc1.21.1'
+
+// Resolve a pristine, unremapped Fabric API only when assembling the install bundle.
+def apiCoordinate = 'net.fabricmc.fabric-api:fabric-api:0.116.19+1.21.1'
+configurations {
+    bundledApi {
+        canBeConsumed = false
+        transitive = false
+    }
+}
+dependencies {
+    minecraft 'com.mojang:minecraft:1.21.1'
+    mappings 'net.fabricmc:yarn:1.21.1+build.3:v2'
+    modImplementation 'net.fabricmc:fabric-loader:0.16.14'
+    modImplementation apiCoordinate
+    bundledApi apiCoordinate
+}
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+}
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') { expand version: project.version }
+}
+
+if (project.hasProperty('smoke')) {
+    apply from: 'tools/smoke.gradle'
+    tasks.named('remapJar') { enabled = false }
+}
+
+// Source includes runtime art and sounds. No Meshy account or film clips needed to build.
+if (!project.hasProperty('smoke')) {
+    tasks.register('stageRelease', Sync) {
+        group = 'distribution'
+        description = 'Collect the remapped mod, unmodified Fabric API and player guide.'
+        dependsOn tasks.named('build')
+        into layout.buildDirectory.dir('stage')
+        from(tasks.named('remapJar')) { into 'mods' }
+        from(configurations.bundledApi) { into 'mods' }
+        from('docs/HUONG-DAN.txt')
+    }
+}

@@ -1,0 +1,52 @@
+{
+  "unfurl": {
+    "subtitle": "subtitles.phongloisi.unfurl",
+    "sounds": [
+      "phongloisi:unfurl"
+    ]
+  },
+  "fold": {
+    "subtitle": "subtitles.phongloisi.fold",
+    "sounds": [
+      "phongloisi:fold"
+    ]
+  },
+  "surge": {
+    "subtitle": "subtitles.phongloisi.surge",
+    "sounds": [
+      "phongloisi:surge"
+    ]
+  },
+  "rumble": {
+    "subtitle": "subtitles.phongloisi.rumble",
+    "sounds": [
+      "phongloisi:rumble"
+    ]
+  },
+  "lift": {
+    "subtitle": "subtitles.phongloisi.lift",
+    "sounds": [
+      "phongloisi:lift"
+    ]
+  },
+  "blink": {
+    "subtitle": "subtitles.phongloisi.blink",
+    "sounds": [
+      "phongloisi:blink"
+    ]
+  },
+  "flap": {
+    "subtitle": "subtitles.phongloisi.flap",
+    "sounds": [
+      "phongloisi:flap1",
+      "phongloisi:flap2",
+      "phongloisi:flap3"
+    ]
+  },
+  "land": {
+    "subtitle": "subtitles.phongloisi.land",
+    "sounds": [
+      "phongloisi:land"
+    ]
+  }
+}

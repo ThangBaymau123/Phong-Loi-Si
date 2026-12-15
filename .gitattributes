@@ -1,0 +1,13 @@
+* text=auto eol=lf
+gradlew text eol=lf
+*.bat text eol=crlf
+*.jar binary
+*.bin binary
+*.png binary
+*.glb binary
+*.ogg binary
+*.zip binary
+
+# Keep packaged resource bytes identical to v1.4.0, including existing line endings.
+src/main/resources/** -text !eol whitespace=cr-at-eol
+docs/HUONG-DAN.txt text eol=lf
